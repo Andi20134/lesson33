@@ -1,0 +1,14 @@
+div{
+    text-align: center;
+    margin-top: 20%;
+    font-family: Arial, Helvetica, serif;
+    background-color:  yellow; 
+}
+button{
+    font-size: 15px;
+    margin: 20px;
+    padding: 15px;
+}
+p{
+    font-size: 20px;
+}
